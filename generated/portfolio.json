@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-09T13:05:36.504Z",
-  "revision": 18,
+  "exportedAt": "2026-12-10T16:02:57.156Z",
+  "revision": 19,
   "data": {
     "schemaVersion": 4,
     "customHtmlEmbed": "",
@@ -111,19 +111,23 @@
       "socials": [
         {
           "label": "Email",
-          "link": "mailto:hello@example.com"
+          "link": "mailto:maryamadel1396@gmail.com",
+          "icon": "email"
         },
         {
           "label": "Linkdin",
-          "link": "https://linkedin.com"
+          "link": "https://www.linkedin.com/in/maryam-adel-4b3075168",
+          "icon": "linkedin"
         },
         {
           "label": "Telegram",
-          "link": "https://t.me"
+          "link": "https://t.me/Mryad",
+          "icon": "telegram"
         },
         {
           "label": "Dribbble",
-          "link": "https://dribbble.com"
+          "link": "https://dribbble.com/maryamad",
+          "icon": "dribbble"
         }
       ]
     },
