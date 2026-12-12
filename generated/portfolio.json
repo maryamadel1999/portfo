@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-12T15:30:38.058Z",
-  "revision": 32,
+  "exportedAt": "2026-12-12T16:31:33.241Z",
+  "revision": 42,
   "data": {
     "schemaVersion": 4,
     "customHtmlEmbed": "",
@@ -264,6 +264,21 @@
         "id": "tag-de1507c7-fdad-4be3-be01-3447345c425f",
         "name": "Chatbot Training",
         "link": ""
+      },
+      {
+        "id": "tag-51ebde6a-9529-45a9-8d73-2e947588ed18",
+        "name": "ReadingTracker",
+        "link": ""
+      },
+      {
+        "id": "tag-8d091deb-0a55-4a5e-80d1-8d979a47798a",
+        "name": "App Design",
+        "link": ""
+      },
+      {
+        "id": "tag-e670ed32-bdc2-4b14-9a28-84aae117ec81",
+        "name": "ReadingHabits",
+        "link": ""
       }
     ],
     "caseStudiesList": [
@@ -280,6 +295,20 @@
           "tag-4e0f4c00-58a4-46c8-a04e-e10e56cd4143",
           "tag-7d7d2ed5-cdc9-4451-ac35-ef07c2ece61f",
           "tag-de1507c7-fdad-4be3-be01-3447345c425f"
+        ]
+      },
+      {
+        "id": "case-27585167-71ef-44a9-8795-623bf4fb5b77",
+        "title": "Rahro, Book & Reading Tracker App",
+        "subtitle": "A Smarter Way to Track Your Reading Habits",
+        "description": "Rahro is a book reading tracker designed to help readers organize their reading journey, track their progress, and build consistent reading habits through a simple and engaging experience.",
+        "image": "/generated/media/01b417e8-7bf5-4bc5-bcbf-e0cec8bf7022.jpg",
+        "ctaText": "View case",
+        "detailUrl": "/project-detail?id=case-27585167-71ef-44a9-8795-623bf4fb5b77",
+        "tags": [
+          "tag-51ebde6a-9529-45a9-8d73-2e947588ed18",
+          "tag-8d091deb-0a55-4a5e-80d1-8d979a47798a",
+          "tag-e670ed32-bdc2-4b14-9a28-84aae117ec81"
         ]
       }
     ],
@@ -298,6 +327,21 @@
           "tag-4e0f4c00-58a4-46c8-a04e-e10e56cd4143",
           "tag-7d7d2ed5-cdc9-4451-ac35-ef07c2ece61f",
           "tag-de1507c7-fdad-4be3-be01-3447345c425f"
+        ]
+      },
+      {
+        "id": "case-27585167-71ef-44a9-8795-623bf4fb5b77",
+        "title": "Rahro, Book & Reading Tracker App",
+        "subtitle": "A Smarter Way to Track Your Reading Habits",
+        "description": "Rahro is a book reading tracker designed to help readers organize their reading journey, track their progress, and build consistent reading habits through a simple and engaging experience.",
+        "image": "/generated/media/01b417e8-7bf5-4bc5-bcbf-e0cec8bf7022.jpg",
+        "ctaText": "View case",
+        "detailUrl": "/project-detail?id=case-27585167-71ef-44a9-8795-623bf4fb5b77",
+        "caseStudyUrl": "/project-detail?id=case-27585167-71ef-44a9-8795-623bf4fb5b77",
+        "tags": [
+          "tag-51ebde6a-9529-45a9-8d73-2e947588ed18",
+          "tag-8d091deb-0a55-4a5e-80d1-8d979a47798a",
+          "tag-e670ed32-bdc2-4b14-9a28-84aae117ec81"
         ]
       }
     ],
@@ -472,6 +516,231 @@
             "subsections": []
           }
         ]
+      },
+      "case-27585167-71ef-44a9-8795-623bf4fb5b77": {
+        "title": "Rahro, Book & Reading Tracker App",
+        "subtitle": "A Smarter Way to Track Your Reading Habits",
+        "leadSummary": "Rahro is a book reading tracker designed to help readers organize their reading journey, track their progress, and build consistent reading habits through a simple and engaging experience.",
+        "heroImage": "/generated/media/a07c564b-f19e-41ba-9caf-e7eba53288cc.jpg",
+        "tags": [
+          "tag-51ebde6a-9529-45a9-8d73-2e947588ed18",
+          "tag-8d091deb-0a55-4a5e-80d1-8d979a47798a",
+          "tag-e670ed32-bdc2-4b14-9a28-84aae117ec81"
+        ],
+        "meta": [
+          {
+            "label": "Company",
+            "value": "Rahnema College"
+          },
+          {
+            "label": "Role",
+            "value": "UI/Ux designer, Visual designer, R&D"
+          },
+          {
+            "label": "Category",
+            "value": "Lifestyle App"
+          },
+          {
+            "label": "Timeline",
+            "value": "October 2024 – December 2024"
+          }
+        ],
+        "sections": [
+          {
+            "id": "section-af26fc86-3ab3-492c-8eb9-d82dd3856c63",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "What is Rahro?",
+            "navTitle": "What is Rahro?",
+            "html": "<p><span>Rahro is an excellent app for managing and tracking reading habits. It offers various features to help users increase their reading volume and organize their books more effectively.</span><br /><span>The main features of Rahro include:</span><br /> </p><ul><li>Daily Reading Time Tracking: Users can record the time spent reading and monitor their progress.</li><li>Goal Setting: The ability to set specific books you aim to read within a given timeframe.</li><li>Analytical Reports: Providing detailed reports on reading volume, reading speed, and the number of books completed.</li><li>Reading Reminders: Sending notifications to remind you to read at designated times and suggesting the best times to set reminders.</li><li><p>Personal Library: Categorizing and saving books you are currently reading, have finished reading, or plan to read.</p><figure class=\"image\"><img src=\"/generated/media/87172061-b88d-4cef-a941-2ee0f346b1b9.jpg\" width=\"800\" height=\"600\" /></figure></li></ul>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-8afa9251-953a-4d61-9329-2ec0d17d6f51",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "Brief",
+            "navTitle": "Brief",
+            "html": "<p><span> A few years ago, I came across a photo of a statue that truly caught my attention. The statue depicted a person drowning while reading a book, and underneath it was written: \"Reading will save you from drowning.\" It’s truly shocking how low the reading rates are in Iran. People here only read for about 18 minutes a week, which is negligible compared to other countries. For example, people in Japan read for about 10 hours a week, and in India, it’s also around 10 hours.</span><br /><span>Since the study conditions in our country aren’t very favorable, we are considering creating a mobile app to make reading a regular habit and increase the average reading time for everyone.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/5f8d5fb2-4908-4067-9c72-7876bdbcbf4d.jpg\" width=\"3200\" height=\"2400\" /></figure></td><td><figure class=\"image\"><img src=\"/generated/media/6fd2b419-303b-4e9a-91c5-63b0cf33e0ae.jpg\" width=\"3200\" height=\"2400\" /></figure></td></tr></tbody></table></figure><blockquote><p><span>SLOW AND STEADY WINS THE RACE</span></p></blockquote>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-efda408b-83be-4357-980a-c3f06375cdb6",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "Problem Statement",
+            "navTitle": "Problem Statement",
+            "html": "<p><span>With the rise of digital entertainment technologies, the habit of reading books has become a significant challenge. Many individuals struggle to find the time or motivation for regular reading due to daily commitments and the appeal of digital media.</span><br /><span>The Rahro app is designed to address this issue by providing effective solutions that help users plan their reading better and create an enjoyable experience, encouraging them to reconnect with the world of books.</span></p>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-be2c73a7-fcf2-4007-ac73-7f709d5f499c",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "possible solution",
+            "navTitle": "possible solution",
+            "html": "<p><span>To encourage people to read and maintain this habit, the Rahro app offers a set of possible solutions:</span></p><p></p><ul><li><h4>Progress Tracking</h4><p><span>Features that allow users to set goals, track their reading progress, and celebrate milestones to maintain motivation.</span></p><p></p></li><li><h4>Reward System</h4><p><span>A system that provides tangible rewards for achieving reading goals, enhancing the reading experience through gamification for added enjoyment.</span></p><p></p></li><li><h4>Focus Enhancement</h4><p><span>By blocking access to selected mobile apps during reading sessions, the app helps improve focus and extend reading time.</span></p><p></p></li><li><h4>Quick and Easy Scheduling</h4><p><span>Tools to assist users in identifying the best times for reading, making it easier to commit to regular reading sessions.</span></p><p></p></li><li><h4>Forming Groups with Fellow Readers</h4><p><span>Creating various groups of book enthusiasts for discussions and socializing can significantly enhance the appeal of reading and foster consistency in the habit.</span></p><p></p></li><li><h4>Consultation</h4><p><span>Guidance from notable individuals in different fields for selecting the best books to read motivates users further. Choosing the right book automatically increases commitment to reading.</span></p><p></p></li><li><h4>Personal Library</h4><p><span>Viewing books that have been read and those awaiting reading creates a pleasant and motivating experience for users.</span></p><p></p></li><li><h4>Finding a Reading Partner</h4><p><span>Connecting with and building friendships with other avid readers can play a vital role in encouraging daily reading. Users can schedule synchronized reading times with their partners.</span></p><p></p></li><li><h4>Book Recommendations Based on User Interests</h4></li><li><p><span>Suggesting books in various topics tailored to user preferences, along with providing accessible summaries, encourages more reading. When users find a book that aligns with their interests, they naturally dedicate more time to reading it.</span></p><figure class=\"image\"><img src=\"/generated/media/0fba0601-e126-41c8-bb82-611ab73cbdf9.jpg\" width=\"4200\" height=\"2124\" /></figure><figure class=\"image\"><img src=\"/generated/media/b3bbd431-d2e5-4ef6-8aa0-837f4f896829.jpg\" width=\"4200\" height=\"2634\" /></figure></li></ul>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-f7d12dfa-23e0-4f68-a066-2480971a43a7",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "User Research",
+            "navTitle": "User Research",
+            "html": "<p><span>Individuals aged 25 to 35 who are employed and have a daily reading time (excluding academic studies) of less than 45 minutes. These individuals prefer reading printed books and are not interested in digital books.</span></p><h3><span>Interview Question</span></h3><p></p><ul><li>When was the last time you set aside time to read a book?</li><li>What challenges and limitations do you face when reading a book?</li><li>Do you have any specific habits while reading?</li><li>Have you ever bought a book but never read it? Why?</li><li>What makes you start reading a book?</li><li>What times of the day do you usually read the most? Do you have a specific place for reading?</li><li>What distracts you the most?</li><li>What makes you lose interest in reading a book?</li><li>Do you remember a specific time or period in your life when you read more books? Why do you think that was the case?</li><li>What is your goal or purpose for reading books?</li><li>If you think there's something you should tell us that we might have missed, please let us know.</li><li><p>What do you usually do in your free time?</p><figure class=\"image\"><img src=\"/generated/media/f9000f96-ee5c-462f-878d-b71fb92d7308.jpg\" width=\"4200\" height=\"2826\" /></figure><h3><span>Competitors Analysis</span></h3><p><span>We conducted a competitive analysis to directly examine the benchmarks and strategies of successful examples in this field and to see how other apps in the habit-building reading domain address similar challenges. Our goal was to broaden our perspective and identify opportunities for improvement in our own app. This analysis allowed us to think critically about our app's features and to provide a more user-friendly and efficient solution.</span></p><figure class=\"image\"><img src=\"/generated/media/f4cd9282-4ba7-464b-99e6-6e3b7ae0fe9d.jpg\" width=\"4200\" height=\"4956\" /></figure><h3><span>User Pain Points</span></h3><figure class=\"image\"><img src=\"/generated/media/1b6a78af-a887-48c4-a8e8-40108fa65622.jpg\" width=\"4200\" height=\"2802\" /></figure><h3><span>Persona</span></h3><figure class=\"image\"><img src=\"/generated/media/5857edfa-0c12-4a0e-9281-aeddb44bef55.jpg\" width=\"4200\" height=\"3432\" /></figure><h3><span>Brainstorming Ideas</span></h3><figure class=\"image\"><img src=\"/generated/media/4374860f-06b3-49e1-9176-b362d9151970.jpg\" width=\"4200\" height=\"3357\" /></figure><h3><span> Idea Prioritization</span></h3><figure class=\"image\"><img src=\"/generated/media/390b2628-6a02-40ef-984d-5e11dc0530ac.jpg\" width=\"4200\" height=\"4569\" /></figure><h3><span>Finalized Ideas</span></h3><p></p></li><li><h4>Track Personal Progress</h4><p><span>Allow users to monitor their reading progress visually. By setting short-term goals, they can compete with themselves, fostering motivation and habit-building.</span></p><p></p></li><li><h4>Smart Reading Reminders</h4><p><span>Users can set personalized reminders for reading. Additionally, the app can analyze their reading patterns and suggest reminders during their most productive reading times.</span></p><p></p></li><li><h4>Focus Timer with Notification Blocker</h4></li><li><span>Introduce a focus timer that disables notifications and limits phone access during reading sessions, helping users maintain concentration and reduce distractions.</span></li></ul>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-60abde53-3523-4419-8c1c-b17ead9a44b8",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "Site Map",
+            "navTitle": "Site Map",
+            "html": "<figure class=\"image\"><img src=\"/generated/media/3cc6dcd4-361c-4980-a032-e16f1759271c.jpg\" width=\"4200\" height=\"2787\" /></figure>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-0edf7168-a48a-49fa-9fcc-35acf763dee5",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "User Flow",
+            "navTitle": "User Flow",
+            "html": "<figure class=\"image\"><img src=\"/generated/media/8b809017-18dc-4a1b-84c3-c00ccf951270.jpg\" width=\"4200\" height=\"4443\" /></figure>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-cff583b4-ac49-4980-890f-bba39c3eb3fe",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "wireframe",
+            "navTitle": "wireframe",
+            "html": "<figure class=\"image\"><img src=\"/generated/media/9a4ddd0e-a566-4f6f-80b2-8f4bdcc14af3.jpg\" width=\"4200\" height=\"4697\" /></figure>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-1dea39a9-0120-4ebd-a5d9-94681ed95d0f",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "Style",
+            "navTitle": "Style",
+            "html": "<figure class=\"image\"><img src=\"/generated/media/cb60d51c-d646-4a81-ae22-2185dc9d196a.png\" width=\"4200\" height=\"7593\" /></figure>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-9701c115-795a-4307-9200-80e14c466baa",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "Component",
+            "navTitle": "Component",
+            "html": "<figure class=\"image\"><img src=\"/generated/media/398fcb6e-9e3d-42cc-9639-da2327c9c99e.jpg\" width=\"4200\" height=\"4476\" /></figure>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-d7da6835-0ccd-464b-858a-cfb5910181b7",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "Design Character",
+            "navTitle": "Design Character",
+            "html": "<figure class=\"image\"><img src=\"/generated/media/eeefc8ac-2c52-40a1-86dc-e6478c769bb7.jpg\" width=\"4200\" height=\"1092\" /></figure>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-c179b459-9c80-47e9-b7b3-852c0b07b9f7",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "Usability Testing",
+            "navTitle": "Usability Testing",
+            "html": "<p><span>In the first usability test, users from the target audience were selected to interact with the app. Various scenarios were set up, and they were asked to try to achieve their goals. Throughout the test, we received a mix of positive and negative feedback regarding different sections of the app. After identifying the issues where users got stuck, we quickly addressed these problems. In the next test, users were able to interact with the app more smoothly and had an improved experience.</span></p><blockquote><h4><span>3 Scenarios</span></h4><h4><span>8 Usability Test</span></h4><h4><span>4 Key Insight</span></h4></blockquote><p> </p><ol><li>Assume you need a reminder for reading the book \"No One Here Tells the Truth\". Please set a reminder for this book on Sundays and Tuesdays at 7:20 PM.</li><li>Assume you are now planning to read the book \"No One Here Tells the Truth\" for 45 minutes. Set the specified time for this book and then start reading. Once you finish, stop your reading and record page number 40.</li><li><p>Assume you have already read 100 pages of the book \"No One Here Tells the Truth\" and now you intend to continue your reading in this app. Add the mentioned book to your book list and enter the page number you have read so far.</p><figure class=\"image\"><img src=\"/generated/media/d89b19aa-6f38-47a5-add1-c65ccccfa8d7.jpg\" width=\"3720\" height=\"2100\" /></figure><figure class=\"image\"><img src=\"/generated/media/4e5ad92d-a15e-4ae2-b818-f1275ad82a73.jpg\" width=\"3720\" height=\"2040\" /></figure><figure class=\"image\"><img src=\"/generated/media/7bfb9f58-a95d-4c44-a7e0-f34c252db371.jpg\" width=\"3720\" height=\"4965\" /></figure></li></ol>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-af85375b-a9a7-44e8-8c3e-a46df704e1eb",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "Our team",
+            "navTitle": "Our team",
+            "html": "<p><span>We are a team of product design and development specialists who have worked on this project with the goal of creating a smooth and engaging user experience. Each team member has played a crucial role in improving the design, usability, and functionality of the application.  \n</span></p><figure class=\"image\"><img src=\"/generated/media/583b21f5-61f0-49ac-860c-e3f969926c90.jpg\" width=\"4200\" height=\"870\" /></figure><p><a href=\"https://www.behance.net/gallery/222274649/Book-Reading-Tracker-App\" rel=\"noopener noreferrer\"><span><strong>Explore the full case study on Behance →</strong></span></a></p><p><span>See more details, design explorations, and the complete project.</span></p>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          }
+        ],
+        "nextProject": {
+          "title": "Hivana, Enterprise Chatbot",
+          "subtitle": "From Conversational Experiences to Knowledge Management & Human Support",
+          "image": "/generated/media/542a8a87-fa2e-4b6d-94ed-042d9f59dbf5.jpg",
+          "link": "/project-detail?id=case-6f899678-f95d-4863-9e11-d52dd10b9c77",
+          "tags": [
+            "tag-c6708af3-56a2-416c-b933-271de8a9c428",
+            "tag-4e0f4c00-58a4-46c8-a04e-e10e56cd4143",
+            "tag-7d7d2ed5-cdc9-4451-ac35-ef07c2ece61f",
+            "tag-de1507c7-fdad-4be3-be01-3447345c425f"
+          ]
+        }
       }
     }
   }
