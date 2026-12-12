@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-10T16:02:57.156Z",
-  "revision": 19,
+  "exportedAt": "2026-12-12T15:30:38.058Z",
+  "revision": 32,
   "data": {
     "schemaVersion": 4,
     "customHtmlEmbed": "",
@@ -38,19 +38,19 @@
       "ctaPrimaryLink": "#projects",
       "ctaSecondaryText": "Download CV",
       "ctaSecondaryLink": "/generated/media/866ebdd7-8837-465d-88bc-f48d03263670.pdf",
-      "profileImage": "/assets/portfolio/maryam-portrait.webp",
+      "profileImage": "/generated/media/b843b6c6-3103-45a0-9f20-a386e51a7d40.png",
       "badges": [
         {
           "label": "Figma graphic",
           "icon": "",
           "positionClass": "card-bottom-left",
-          "image": "/assets/portfolio/hero-figma.png"
+          "image": "/generated/media/6cd893d2-22aa-4eb4-900c-49e734249866.png"
         },
         {
           "label": "Design graphic",
           "icon": "",
           "positionClass": "card-top-right",
-          "image": "/assets/portfolio/hero-design.png"
+          "image": "/generated/media/1414e545-3f87-482f-9bf0-c47c27826a03.png"
         }
       ]
     },
@@ -65,6 +65,7 @@
       ],
       "skills": [
         "Usability Testing",
+        "Ai Native Design",
         "User Interviews",
         "Jobs to Be Done",
         "Benchmarking",
@@ -160,8 +161,7 @@
       "Responsive Design",
       "Attention to Detail",
       "Prototype",
-      "AI-Native Design",
-      ""
+      "AI-Native Design"
     ],
     "experiences": [
       {
@@ -182,40 +182,40 @@
     ],
     "testimonials": [
       {
-        "quote": "I had a really valuable mentoring session. She provided clear, structured, and practical guidance throughout our conversation. I especially appreciated…",
+        "quote": "Working with Maryam has been a truly great experience. We've collaborated on several projects, including an AI-powered chatbot and a real estate investment platform, and one thing I've always appreciated about ...",
         "name": "Zahra Hakimianfar",
         "role": "Product Manager",
         "initials": "ZH",
-        "image": "/assets/portfolio/testimonial-avatar.webp",
-        "link": "https://www.linkedin.com",
-        "fullQuote": ""
+        "image": "/generated/media/d2875d3f-295d-4de0-a0cd-e7cc0b2f4056.jpg",
+        "link": "https://www.linkedin.com/in/zahra-hakimianfar/",
+        "fullQuote": "Working with Maryam has been a truly great experience. We've collaborated on several projects, including an AI-powered chatbot and a real estate investment platform, and one thing I've always appreciated about her is how much thought she puts into her work.\n\nWhenever we discuss a new idea or requirement, Maryam doesn't just jump into designing. She takes the time to understand the problem, put herself in the customer's shoes, explore competitors, and consider best practices before coming up with a solution. You can always count on her to think things through and deliver designs that are not only visually appealing but also practical and aligned with the product's needs.\n\nShe's creative, detail-oriented, responsible, and genuinely great to work with. I especially appreciate her ability to balance customer needs with the team's capabilities while always aiming for the best possible outcome.\n\nI'm really glad I had the opportunity to work with Maryam, and I'd be happy to work with her again. Highly recommended!"
       },
       {
-        "quote": "I had a really valuable mentoring session. She provided clear, structured, and practical guidance throughout our conversation. I especially appreciated…",
-        "name": "Zahra Hakimianfar",
-        "role": "Product Manager",
-        "initials": "ZH",
-        "image": "/assets/portfolio/testimonial-avatar.webp",
-        "link": "https://www.linkedin.com",
-        "fullQuote": ""
+        "quote": "I’ve really enjoyed working with Maryam Adel. She is punctual, flexible, and approachable. She has a strong understanding of requirements before designing and always considers technical feasibility...",
+        "name": "Elahe Ranjbar",
+        "role": "Frontend Web Developer",
+        "initials": "ER",
+        "image": "/generated/media/4023a4c7-4ee1-4f0b-9212-5bd8d47aaea9.jpg",
+        "link": "https://www.linkedin.com/in/elahe-ranjbar-24b303298/",
+        "fullQuote": "I’ve really enjoyed working with Maryam Adel. She is punctual, flexible, and approachable. She has a strong understanding of requirements before designing and always considers technical feasibility to ensure her designs can be effectively implemented. A reliable and collaborative teammate."
       },
       {
-        "quote": "I had a really valuable mentoring session. She provided clear, structured, and practical guidance throughout our conversation. I especially appreciated…",
-        "name": "Zahra Hakimianfar",
-        "role": "Product Manager",
-        "initials": "ZH",
-        "image": "/assets/portfolio/testimonial-avatar.webp",
-        "link": "https://www.linkedin.com",
-        "fullQuote": ""
+        "quote": "Working with Mrs. Adel has been a great experience. As a front-end developer, I truly appreciate her attention to detail, creativity, and ability to balance visual aesthetics with usability and technical requirements...",
+        "name": "Mehdi Sharifi",
+        "role": "Frontend Developer",
+        "initials": "MSH",
+        "image": "/generated/media/64abaac2-7f05-4442-8747-53e68727aff5.png",
+        "link": "https://www.linkedin.com/in/mehdi-sharifi-dev/",
+        "fullQuote": "Working with Mrs. Adel has been a great experience. As a front-end developer, I truly appreciate her attention to detail, creativity, and ability to balance visual aesthetics with usability and technical requirements. Her open-minded approach, willingness to embrace feedback and adapt to changes, and collaborative mindset make the development process smoother and more enjoyable. Perceptive, attentive, supportive, and committed are the words that come to mind when I reflect on my time working with her."
       },
       {
-        "quote": "I had a really valuable mentoring session. She provided clear, structured, and practical guidance throughout our conversation. I especially appreciated…",
-        "name": "Zahra Hakimianfar",
-        "role": "Product Manager",
-        "initials": "ZH",
-        "image": "/assets/portfolio/testimonial-avatar.webp",
-        "link": "https://www.linkedin.com",
-        "fullQuote": ""
+        "quote": "I had the pleasure of mentoring Maryam during a Product Design Bootcamp in Rahnema college. She is a talented and motivated person with a strong way of thinking and a real interest in learning...",
+        "name": "Ehsan Makkeh",
+        "role": "Product Designer",
+        "initials": "EM",
+        "image": "/generated/media/4367a1e3-103d-4d63-91e2-b14dd307ac69.png",
+        "link": "https://www.linkedin.com/in/ehsanmakkeh/",
+        "fullQuote": "I had the pleasure of mentoring Maryam during a Product Design Bootcamp in Rahnema college. She is a talented and motivated person with a strong way of thinking and a real interest in learning.\n\nWhat I particularly liked about working with her was her curiosity , commitment, and the way she approached problems. Moreover She was always eager to learn, open to feedback, and willing to put in the effort to improve her work.\n\nI believe she has great potential as a Product Designer, and I’m happy to recommend her to any team looking for a thoughtful, dedicated, and talented designer."
       }
     ],
     "lifePhotos": [
@@ -333,36 +333,11 @@
         ],
         "sections": [
           {
-            "id": "case-gallery",
-            "gallery": [
-              {
-                "image": "/generated/media/54276c1e-7ac0-4a5b-971c-23d46c67123b.jpg",
-                "caption": ""
-              },
-              {
-                "image": "/generated/media/570cd43f-cdee-48f8-99f3-6eb152473b5a.jpg",
-                "caption": ""
-              },
-              {
-                "image": "/generated/media/2c26c4b6-93ad-4204-9273-cae5d9049fd5.jpg",
-                "caption": ""
-              }
-            ],
-            "contentOrder": [
-              "slider",
-              "editor"
-            ],
-            "title": "",
-            "navTitle": "Gallery",
-            "paragraphs": [],
-            "subsections": []
-          },
-          {
-            "id": "section-20343643-165f-4ad8-8864-aa3b64c6f0eb",
+            "id": "section-d7d95a3f-a1b0-4fc1-ad9a-33cdb7afbc81",
             "gallery": [],
             "contentOrder": [
-              "slider",
-              "editor"
+              "editor",
+              "slider"
             ],
             "title": "Summary",
             "navTitle": "Summary",
@@ -372,53 +347,66 @@
             "subsections": []
           },
           {
-            "id": "section-8b613251-50f5-41d0-8085-ac7e77034066",
+            "id": "section-18ea94f2-904f-4343-9748-9e7cba3f7044",
             "gallery": [],
             "contentOrder": [
-              "slider",
-              "editor"
+              "editor",
+              "slider"
             ],
             "title": "The Context",
             "navTitle": "The Context",
-            "html": "<p><span>The organization was the product’s customer, but the end user was not necessarily an employee. Hivana was designed to serve a wide range of organizations with different needs. For example, one of its clients, Persian Gulf Commercial Complex in Yazd, wanted visitors to be able to ask questions about the complex’s services and facilities through interactive kiosks. Another client, Saman Bank, aimed to use the chatbot to support its customers and streamline contact center-related processes.</span><br /><span>These varying needs made it essential to design a shared chat interface with configurable management capabilities. Administrators needed to prepare the organization’s knowledge and rules; users needed to find the right answers or next steps; and human agents needed to receive and follow up on relevant requests.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/188f5fe4-d5fe-4416-bbb6-1f2cd54c49ec.jpg\" width=\"4800\" height=\"3600\" /></figure></td><td><figure class=\"image\"><img src=\"/generated/media/2701eb77-95a4-46bc-a558-99ca2c8518c1.jpg\" width=\"4800\" height=\"3600\" /></figure></td></tr></tbody></table></figure>",
+            "html": "<p><span>The organization was the product’s customer, but the end user was not necessarily an employee. Hivana was designed to serve a wide range of organizations with different needs. For example, one of its clients, Persian Gulf Commercial Complex in Yazd, wanted visitors to be able to ask questions about the complex’s services and facilities through interactive kiosks. Another client, Saman Bank, aimed to use the chatbot to support its customers and streamline contact center-related processes.</span><br /><span>These varying needs made it essential to design a shared chat interface with configurable management capabilities. Administrators needed to prepare the organization’s knowledge and rules; users needed to find the right answers or next steps; and human agents needed to receive and follow up on relevant requests.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/294b50cd-fbac-401e-b93c-6bb2df57fa6a.jpg\" width=\"4800\" height=\"3600\" /></figure></td><td><figure class=\"image\"><img src=\"/generated/media/6d6a8459-75ca-4059-b768-874b064f68d9.jpg\" width=\"4800\" height=\"3600\" /></figure></td></tr></tbody></table></figure>",
             "quote": "",
             "paragraphs": [],
             "subsections": []
           },
           {
-            "id": "section-eaca9828-1405-4005-98ed-46b397cf95e3",
+            "id": "section-71cb54d6-3297-4c23-9fe5-7645c0b0e377",
             "gallery": [],
             "contentOrder": [
-              "slider",
-              "editor"
+              "editor",
+              "slider"
             ],
             "title": "Design Process",
             "navTitle": "Design Process",
-            "html": "<p><span>I was responsible for the end-to-end UI/UX design of all product areas. Client and end-user needs informed feature definition, while my role was to translate those requirements into information architecture, interaction flows, and implementation-ready interfaces. After handoff, I also worked closely with the development team, particularly frontend engineers, to resolve design-related questions and clarify implementation details.</span><br /><span>The process began with gathering requirements and evolved through client feedback and close collaboration with the development team. As new client needs emerged, the product scope expanded, leading to iterations and redesigns in areas such as conversation management.</span></p><figure class=\"image\"><img src=\"/generated/media/413ed1b6-1aa9-4bdb-be49-204f47b8a172.jpg\" width=\"2961\" height=\"1026\" /></figure>",
+            "html": "<p><span>I was responsible for the end-to-end UI/UX design of all product areas. Client and end-user needs informed feature definition, while my role was to translate those requirements into information architecture, interaction flows, and implementation-ready interfaces. After handoff, I also worked closely with the development team, particularly frontend engineers, to resolve design-related questions and clarify implementation details.</span><br /><span>The process began with gathering requirements and evolved through client feedback and close collaboration with the development team. As new client needs emerged, the product scope expanded, leading to iterations and redesigns in areas such as conversation management.</span></p><figure class=\"image\"><img src=\"/generated/media/2289c6e6-dc99-4d68-a57c-95b6ff5f5fab.jpg\" width=\"2961\" height=\"1026\" /></figure>",
             "quote": "",
             "paragraphs": [],
             "subsections": []
           },
           {
-            "id": "section-b1340ac6-a3e1-4695-bafe-c69537f16197",
+            "id": "section-a1d00292-f141-4dfe-ab31-20acdaf97288",
             "gallery": [],
             "contentOrder": [
-              "slider",
-              "editor"
+              "editor",
+              "slider"
             ],
             "title": "A Closer Look at Hivana",
             "navTitle": "A Closer Look at Hivana",
-            "html": "<p><span>A selection of key screens showcasing both sides of Hivana: the admin dashboard for managing the platform and the user-facing chatbot interface.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/ad75b7eb-7c08-4737-b6e6-64e53f80ca50.jpg\" width=\"4800\" height=\"3600\" /></figure></td><td><figure class=\"image\"><img src=\"/generated/media/42c2b79e-1a9f-47f8-bfad-73f7e17c46cb.jpg\" width=\"4800\" height=\"3600\" /></figure></td></tr></tbody></table></figure>",
+            "html": "<p><span>A selection of key screens showcasing both sides of Hivana: the admin dashboard for managing the platform and the user-facing chatbot interface.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/21964341-148f-40ab-9c8d-b50c61d00d81.jpg\" width=\"4800\" height=\"3600\" /></figure></td><td><figure class=\"image\"><img src=\"/generated/media/1bd57a7a-16f2-4b85-9c34-5530258ba160.jpg\" width=\"4800\" height=\"3600\" /></figure></td></tr></tbody></table></figure>",
             "quote": "",
             "paragraphs": [],
             "subsections": []
           },
           {
-            "id": "section-113f83cb-5886-4fa0-b394-b6b0d3641623",
-            "gallery": [],
+            "id": "section-a0accfc7-52bc-42d0-88a1-ac516024f561",
+            "gallery": [
+              {
+                "image": "/generated/media/b81f2bf6-4a59-48dc-bcd5-1e445b33e700.jpg",
+                "caption": ""
+              },
+              {
+                "image": "/generated/media/d06803c2-b070-4d4f-bd3d-44a70655fd6e.jpg",
+                "caption": ""
+              },
+              {
+                "image": "/generated/media/5a67bb6f-4fb5-4524-b586-2f58c5cc6ca7.jpg",
+                "caption": ""
+              }
+            ],
             "contentOrder": [
-              "slider",
-              "editor"
+              "editor",
+              "slider"
             ],
             "title": "Knowledge Management",
             "navTitle": "Knowledge Management",
@@ -428,57 +416,57 @@
             "subsections": []
           },
           {
-            "id": "section-e2c0ec76-0cf5-4be6-a0ae-be7090cfb71b",
+            "id": "section-cfbf3a20-3efb-4ed9-ad2c-9144560c9053",
             "gallery": [],
             "contentOrder": [
-              "slider",
-              "editor"
+              "editor",
+              "slider"
             ],
             "title": "First Challenge",
             "navTitle": "First Challenge",
-            "html": "<h3><span>Unifying Conversation Management</span></h3><ul><li><h4><span>The Problem</span></h4></li></ul><p><span>The product was initially focused on automated responses. With the introduction of human support, AI conversations and human-agent conversations were managed on two separate pages, despite sharing similar information and administrative tasks. Client feedback prompted a reassessment of this structure.</span></p><ul><li><h4><span>My Design Decision</span></h4></li></ul><p><span>In collaboration with the development team, I consolidated both sections into a unified workspace. The page structure was organized around conversation status, while key information such as user details, assigned agent, and support type was highlighted in each conversation card. I also introduced a support-type filter to distinguish between AI-handled, human-agent, and hybrid conversations.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/b478b300-5419-43bd-bdc7-d00e0295326a.jpg\" width=\"4800\" height=\"3600\" /><figcaption><span>Beafore</span></figcaption></figure></td><td><figure class=\"image\"><img src=\"/generated/media/ed9f0a7c-4ef9-402f-bfe8-6fe3d349ae76.jpg\" width=\"4800\" height=\"3600\" /><figcaption><span>After</span></figcaption></figure></td></tr></tbody></table></figure><p><span><strong>Outcome &amp; Design Considerations</strong></span></p><p><span>The number of main conversation management areas was reduced from two to one. While this was a confirmed structural improvement, consolidating both workflows introduced the risk of mixing different conversation types. To maintain clarity, I used tabs, assignment labels, and support-type filters to keep them clearly distinguishable.</span></p>",
+            "html": "<p><span style=\"color:rgb(102, 150, 255)\"><span>Unifying Conversation Management</span></span></p><h4><span>The Problem</span></h4><p><span>The product was initially focused on automated responses. With the introduction of human support, AI conversations and human-agent conversations were managed on two separate pages, despite sharing similar information and administrative tasks. Client feedback prompted a reassessment of this structure.</span></p><p><span><strong>My Design Decision</strong></span></p><p><span>In collaboration with the development team, I consolidated both sections into a unified workspace. The page structure was organized around conversation status, while key information such as user details, assigned agent, and support type was highlighted in each conversation card. I also introduced a support-type filter to distinguish between AI-handled, human-agent, and hybrid conversations.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/2ca46c4d-8113-4c24-9f97-9475d81491b1.jpg\" width=\"4800\" height=\"3600\" /><figcaption><span>Beafore</span></figcaption></figure></td><td><figure class=\"image\"><img src=\"/generated/media/b9dfb214-27cf-4757-adef-94114a09cdfd.jpg\" width=\"4800\" height=\"3600\" /><figcaption><span>After</span></figcaption></figure></td></tr></tbody></table></figure><h4><span>Outcome &amp; Design Considerations</span></h4><p><span>The number of main conversation management areas was reduced from two to one. While this was a confirmed structural improvement, consolidating both workflows introduced the risk of mixing different conversation types. To maintain clarity, I used tabs, assignment labels, and support-type filters to keep them clearly distinguishable.</span></p>",
             "quote": "",
             "paragraphs": [],
             "subsections": []
           },
           {
-            "id": "section-b87e9c2f-02cc-4b04-bcd9-39c4d489e8fc",
+            "id": "section-511f0b61-2f0c-4cfc-a7b3-dd22523753d8",
             "gallery": [],
             "contentOrder": [
-              "slider",
-              "editor"
+              "editor",
+              "slider"
             ],
             "title": "Second Challenge",
             "navTitle": "Second Challenge",
-            "html": "<p><span><strong>Managing Actions Within Limited Space</strong></span></p><p> </p><p><span>The Problem </span></p><p><span>The chatbot needed to be accessible across multiple environments, including desktop, mobile, iframe windows, and kiosks. The interface included five primary actions in the top bar: closing the chatbot, resizing the window, restarting the conversation, logging in or signing up, and accessing the AI assistant. Displaying all five actions simultaneously created a crowded top bar, particularly in smaller windows.</span><br /><span>Limited screen width was not the only factor behind this decision. The kiosk was designed for public use and did not require user login or personal conversation history, unlike the personal versions, which had different needs. This introduced two separate design considerations: which features were necessary for each environment, and how those features should be presented within the available space.</span></p><p><span>My Design Decision</span></p><p><span>I prioritized the actions based on their importance and need for direct access. Essential actions remained visible in the top bar, while lower-priority options were moved into a More menu. This ensured that not all features competed for visibility at the same level, while keeping secondary actions accessible through a secondary layer. This approach aligned with the principle of Progressive Disclosure.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/30045514-0107-4d45-ad93-643319b5113e.jpg\" width=\"4800\" height=\"3600\" /><figcaption><span>Beafore</span></figcaption></figure></td><td><figure class=\"image\"><img src=\"/generated/media/dd2bbedb-c834-4e0f-b5fd-c779e8b8101f.jpg\" width=\"4800\" height=\"3600\" /><figcaption><span>After</span></figcaption></figure></td></tr></tbody></table></figure><p><span><strong>Outcome &amp; Design Considerations</strong></span></p><p><span>The number of simultaneously visible buttons in the top bar was reduced, while access to secondary actions was preserved. The trade-off was an additional step required to access options within the More menu.</span></p>",
+            "html": "<p><span style=\"color:rgb(102, 150, 255)\"><span>Managing Actions Within Limited Space</span></span></p><h4><span>The Problem </span></h4><p><span>The chatbot needed to be accessible across multiple environments, including desktop, mobile, iframe windows, and kiosks. The interface included five primary actions in the top bar: closing the chatbot, resizing the window, restarting the conversation, logging in or signing up, and accessing the AI assistant. Displaying all five actions simultaneously created a crowded top bar, particularly in smaller windows.</span><br /><span>Limited screen width was not the only factor behind this decision. The kiosk was designed for public use and did not require user login or personal conversation history, unlike the personal versions, which had different needs. This introduced two separate design considerations: which features were necessary for each environment, and how those features should be presented within the available space.</span></p><h4><span>My Design Decision</span></h4><p><span>I prioritized the actions based on their importance and need for direct access. Essential actions remained visible in the top bar, while lower-priority options were moved into a More menu. This ensured that not all features competed for visibility at the same level, while keeping secondary actions accessible through a secondary layer. This approach aligned with the principle of Progressive Disclosure.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/99758607-a95f-43f4-8b91-824ec9c42603.jpg\" width=\"4800\" height=\"3600\" /><figcaption><span>Beafore</span></figcaption></figure></td><td><figure class=\"image\"><img src=\"/generated/media/f6435907-3579-4658-98d6-8505f1d34254.jpg\" width=\"4800\" height=\"3600\" /><figcaption><span>After</span></figcaption></figure></td></tr></tbody></table></figure><h4><span>Outcome &amp; Design Considerations</span></h4><p><span>The number of simultaneously visible buttons in the top bar was reduced, while access to secondary actions was preserved. The trade-off was an additional step required to access options within the More menu.</span></p>",
             "quote": "",
             "paragraphs": [],
             "subsections": []
           },
           {
-            "id": "section-73b0ca93-3f45-4bba-98f6-85982a01fb4f",
+            "id": "section-11a018a8-1c37-46f5-acc0-f249a8dff767",
             "gallery": [],
             "contentOrder": [
-              "slider",
-              "editor"
+              "editor",
+              "slider"
             ],
             "title": "UI Kit",
             "navTitle": "UI Kit",
-            "html": "<p><span>Alongside designing the product interfaces, I developed its UI Kit. The library includes colors, typography, icons, and reusable components such as buttons, input fields, tables, search, pagination, selectors, checkboxes, chips, and notifications. For buttons and input fields, I defined multiple sizes and interaction states, including hover, focus, disabled, filled, and empty states.</span><br /><span>This shared foundation made it easier to maintain consistency across different product areas and evaluate how components worked in real-world scenarios. The key outcome was a structured set of reusable components and interaction states, implemented across the actual product interfaces.</span></p><figure class=\"image\"><img src=\"/generated/media/24eb7a36-b19c-4819-abad-1f7cc09b949c.jpg\" width=\"4800\" height=\"3600\" /></figure>",
+            "html": "<p><span>Alongside designing the product interfaces, I developed its UI Kit. The library includes colors, typography, icons, and reusable components such as buttons, input fields, tables, search, pagination, selectors, checkboxes, chips, and notifications. For buttons and input fields, I defined multiple sizes and interaction states, including hover, focus, disabled, filled, and empty states.</span><br /><span>This shared foundation made it easier to maintain consistency across different product areas and evaluate how components worked in real-world scenarios. The key outcome was a structured set of reusable components and interaction states, implemented across the actual product interfaces.</span></p><figure class=\"image\"><img src=\"/generated/media/7e606e1e-7aa9-408c-8332-90bc1df75ab7.jpg\" width=\"4800\" height=\"3600\" /></figure>",
             "quote": "",
             "paragraphs": [],
             "subsections": []
           },
           {
-            "id": "section-31132199-cdf0-4f3b-a210-077654d08d4f",
+            "id": "section-7b390b72-c3a0-4e9c-82d5-348f7e787e6a",
             "gallery": [],
             "contentOrder": [
-              "slider",
-              "editor"
+              "editor",
+              "slider"
             ],
             "title": "Impact & Results",
             "navTitle": "Impact & Results",
-            "html": "<p><span>Following the design phase, I continued collaborating with the development team, helping resolve frontend-related questions and clarify interface behaviors and implementation details to ensure the final experience aligned with the design vision.</span><br /><span>The improved user experience, alongside the broader product development efforts, contributed to measurable business outcomes:</span><br /> </p><ul><li><span><strong>30% reduction</strong></span> in repetitive customer support inquiries.</li><li><span><strong>40% improvement</strong></span> in response time.</li></ul><p><span>These results demonstrated how thoughtful UX design, combined with effective AI capabilities, can streamline customer support operations and create a more efficient experience for both organizations and their users.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/597edf49-5355-41dc-bb07-a8a0bdddd922.jpg\" width=\"4800\" height=\"3600\" /></figure></td><td><figure class=\"image\"><img src=\"/generated/media/705c5b32-1093-4586-a9ae-7f0631dca6dd.jpg\" width=\"4800\" height=\"3600\" /></figure></td></tr></tbody></table></figure>",
+            "html": "<p><span>Following the design phase, I continued collaborating with the development team, helping resolve frontend-related questions and clarify interface behaviors and implementation details to ensure the final experience aligned with the design vision.</span><br /><span>The improved user experience, alongside the broader product development efforts, contributed to measurable business outcomes:</span><br /> </p><ul><li><span><strong>30% reduction</strong></span> in repetitive customer support inquiries.</li><li><span><strong>40% improvement</strong></span> in response time.</li></ul><p><span>These results demonstrated how thoughtful UX design, combined with effective AI capabilities, can streamline customer support operations and create a more efficient experience for both organizations and their users.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/ab433331-b669-4eee-8a7d-a912c0d87e59.jpg\" width=\"4800\" height=\"3600\" /></figure></td><td><figure class=\"image\"><img src=\"/generated/media/e519b3b2-9bc9-4f2e-8eba-e4bb7fb09f5b.jpg\" width=\"4800\" height=\"3600\" /></figure></td></tr></tbody></table></figure>",
             "quote": "",
             "paragraphs": [],
             "subsections": []
