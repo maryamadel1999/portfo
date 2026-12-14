@@ -1,7 +1,7 @@
 {
   "version": 1,
-  "exportedAt": "2026-12-12T16:40:55.844Z",
-  "revision": 42,
+  "exportedAt": "2026-12-14T18:54:54.610Z",
+  "revision": 44,
   "data": {
     "schemaVersion": 4,
     "customHtmlEmbed": "",
@@ -399,7 +399,7 @@
             ],
             "title": "The Context",
             "navTitle": "The Context",
-            "html": "<p><span>The organization was the product’s customer, but the end user was not necessarily an employee. Hivana was designed to serve a wide range of organizations with different needs. For example, one of its clients, Persian Gulf Commercial Complex in Yazd, wanted visitors to be able to ask questions about the complex’s services and facilities through interactive kiosks. Another client, Saman Bank, aimed to use the chatbot to support its customers and streamline contact center-related processes.</span><br /><span>These varying needs made it essential to design a shared chat interface with configurable management capabilities. Administrators needed to prepare the organization’s knowledge and rules; users needed to find the right answers or next steps; and human agents needed to receive and follow up on relevant requests.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/294b50cd-fbac-401e-b93c-6bb2df57fa6a.jpg\" width=\"4800\" height=\"3600\" /></figure></td><td><figure class=\"image\"><img src=\"/generated/media/6d6a8459-75ca-4059-b768-874b064f68d9.jpg\" width=\"4800\" height=\"3600\" /></figure></td></tr></tbody></table></figure>",
+            "html": "<p><span>The organization was the product’s customer, but the end user was not necessarily an employee. Hivana was designed to serve a wide range of organizations with different needs. For example, one of its clients, Persian Gulf Commercial Complex in Yazd, wanted visitors to be able to ask questions about the complex’s services and facilities through interactive kiosks. Another client, Saman Bank, aimed to use the chatbot to support its customers and streamline contact center-related processes.</span><br /><span>These varying needs made it essential to design a shared chat interface with configurable management capabilities. Administrators needed to prepare the organization’s knowledge and rules; users needed to find the right answers or next steps; and human agents needed to receive and follow up on relevant requests.</span></p><figure class=\"table\"><table><tbody><tr><td><figure class=\"image\"><img src=\"/generated/media/294b50cd-fbac-401e-b93c-6bb2df57fa6a.jpg\" width=\"4800\" height=\"3600\" /></figure></td><td><figure class=\"image\"><img src=\"/generated/media/06833122-629c-4f0a-84a5-32f480cfe8a4.jpg\" width=\"4800\" height=\"3600\" /></figure></td></tr></tbody></table></figure><h4><span><strong>Hivana in Action</strong></span></h4><p><span>Bringing the design to life beyond the screen. Hivana is designed to support a variety of real-world use cases. One example is its deployment on interactive kiosks at Persian Gulf Commercial Complex in Yazd, where visitors can access information and receive assistance through an AI-powered conversational experience.</span></p>",
             "quote": "",
             "paragraphs": [],
             "subsections": []
@@ -414,6 +414,20 @@
             "title": "Design Process",
             "navTitle": "Design Process",
             "html": "<p><span>I was responsible for the end-to-end UI/UX design of all product areas. Client and end-user needs informed feature definition, while my role was to translate those requirements into information architecture, interaction flows, and implementation-ready interfaces. After handoff, I also worked closely with the development team, particularly frontend engineers, to resolve design-related questions and clarify implementation details.</span><br /><span>The process began with gathering requirements and evolved through client feedback and close collaboration with the development team. As new client needs emerged, the product scope expanded, leading to iterations and redesigns in areas such as conversation management.</span></p><figure class=\"image\"><img src=\"/generated/media/2289c6e6-dc99-4d68-a57c-95b6ff5f5fab.jpg\" width=\"2961\" height=\"1026\" /></figure>",
+            "quote": "",
+            "paragraphs": [],
+            "subsections": []
+          },
+          {
+            "id": "section-2d5cf23f-b517-4543-aca9-33f461a3ea4b",
+            "gallery": [],
+            "contentOrder": [
+              "editor",
+              "slider"
+            ],
+            "title": "Competitive Analysis",
+            "navTitle": "Competitive Analysis",
+            "html": "<p><span>A comparison of Iranian chatbot competitors and global references for Hivana’s enterprise experience.</span></p><figure class=\"image\"><img src=\"/generated/media/81e48429-8c6d-4b94-930d-bb800dfaccaa.jpg\" width=\"2961\" height=\"3126\" /></figure><h4><span style=\"color:rgb(102, 150, 255)\"><span>Design takeaway</span></span></h4><p><span>Hivana brings knowledge management and human handoff together. Teams can maintain the sources behind AI answers and continue conversations that need an agent.</span></p>",
             "quote": "",
             "paragraphs": [],
             "subsections": []
